@@ -6,7 +6,7 @@ technologies:
   - Truss analysis
   - GitHub
 featured: true   # change to true to always show this project on your home page
-image: # /assets/images/spaceship-design.jpg
+image: # /assets/images/free-body-diagram.jpeg
 imagealt: Truss FBD
 ---
 
