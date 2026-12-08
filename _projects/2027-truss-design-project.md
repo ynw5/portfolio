@@ -10,6 +10,7 @@ image: /assets/images/Waddell__A__Truss_Bridge,_Spanning_Lin_Branch_Creek,_Misso
 imagealt: Truss FBD
 ---
 
+>> Cover image credit: Wikipedia *Waddell__A__Truss_Bridge,_Spanning_Lin_Branch_Creek,_Missouri_cropped.jpg*
 **Assignment Description:** 
 <br> “The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction.” - ENGRD 2020 Portfolio Assignment 
 <br>
