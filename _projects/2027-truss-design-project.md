@@ -51,4 +51,6 @@ To find the vertical displacement fo C, I used the virtual work method to apply 
 
 My original selection of W150 x 13.5 was enough to support the loading. My bridge also met the minimum factor of safety and maximum deflection requirements. 
 
->> Sources used: I used my textbook appendix in order to get the material properties for steel and timber, as well as the wide flange properties for my beams. I consulted ChatGPT for help on formatting my GitHub website (image insertion, text formatting), and also as a scientific calculator. I also asked it for help explaining the virtual work method and Euler buckling. 
+>> Sources used: I used my textbook appendix in order to get the material properties for steel and timber, as well as the wide flange properties for my beams. I consulted ChatGPT for help on formatting my GitHub website (image insertion, text formatting). My prompt for these requests were "how do I indent my text, how do i embed an image, and how do I bold text on a GitHub markdown file." I also asked "explain the virtual work method." It responded with: 
+<img src="{{ '/assets/images/10.png' | relative_url }}" alt="vertical deflection" style="width: 100%; height: auto;">
+
