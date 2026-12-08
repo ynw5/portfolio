@@ -6,7 +6,7 @@ technologies:
   - Truss analysis
   - GitHub
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/2.png
+image: /assets/images/Waddell__A__Truss_Bridge,_Spanning_Lin_Branch_Creek,_Missouri_cropped.jpg
 imagealt: Truss FBD
 ---
 
