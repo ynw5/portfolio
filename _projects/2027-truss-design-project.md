@@ -29,7 +29,7 @@ imagealt: Truss FBD
 
 I will be proposing a Waddell A truss for my bridge design. I think it looks interesting and is also useful for spanning small distances as in this scenario. First I came up with a basic design using 12m length and 3m height as my starting criteria. The deck width is 2m.
 
-<img src="{{ '/assets/images/truss-dimensions.jpeg' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
+<img src="{{ '/assets/images/truss-dimensions.png' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
 
 Then, using a uniformly distributed load of 30 kN, I was able to calculate the reaction forces at pins A, B, C, D, and E, as well as the reaction forces at pin A and roller E. The calculations are shown below. 
 <br>
