@@ -14,13 +14,14 @@ imagealt: Truss FBD
 
 **Parameter Design specification**
 Bridge span: 12 m  
-
 Truss height: 2.0–3.0 m  
-
 Bridge width: 2.0 m  
 
-Maximum vertical load: 30 kN
-Minimum factor of safety: 2.0
-Maximum allowable vertical deflection: 25 mm (unit load / virtual work method)
-Support conditions: Pin and roller
-Structural configuration: Planar, pin-jointed truss
+Support conditions: Pin and roller  
+Structural configuration: Planar, pin-jointed truss  
+
+Maximum vertical load: 30 kN  
+Minimum factor of safety: 2.0  
+Maximum allowable vertical deflection: 25 mm (unit load / virtual work method)  
+
+
