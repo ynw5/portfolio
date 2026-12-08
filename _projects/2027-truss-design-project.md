@@ -13,16 +13,24 @@ imagealt: Truss FBD
 **Assignment Description:** 
 <br> “The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction.” - ENGRD 2020 Portfolio Assignment 
 
-**Parameter Design specification**  
-Bridge span: 12 m  
-Truss height: 2.0–3.0 m  
-Bridge width: 2.0 m  
+<br>
 
-Support conditions: Pin and roller  
-Structural configuration: Planar, pin-jointed truss  
+**<u>Parameter Design specification</u>**
+<div>
+  <strong>Bridge span:</strong> 12 m <br>
+  <strong>Truss height:</strong> 2.0–3.0 m <br>
+  <strong>Bridge width:</strong> 2.0 m <br>
+  <strong>Maximum vertical load:</strong> 30 kN <br>
+  <strong>Minimum factor of safety:</strong> 2.0 <br>
+  <strong>Maximum allowable vertical deflection:</strong> 25 mm (unit load / virtual work method) <br>
+  <strong>Support conditions:</strong> Pin and roller <br>
+  <strong>Structural configuration:</strong> Planar, pin-jointed truss
+</div>
 
-Maximum vertical load: 30 kN  
-Minimum factor of safety: 2.0  
-Maximum allowable vertical deflection: 25 mm (unit load / virtual work method)  
+<br>
 
+I will be proposing a Waddell A truss for my bridge design. I think it looks interesting and is also useful for spanning small distances as in this scenario. First I came up with a basic design using 12m length and 3m height as my starting criteria. The deck width is 2m.
 
+<img src="{{ '/assets/images/free-body-diagram-1.jpeg' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
+
+Then, using a uniformly distributed load of 30 kN, I was able to calculate the reaction forces at pins A, B, C, D, and E, as well as the reaction forces at pin A and roller E.
