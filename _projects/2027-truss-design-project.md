@@ -38,6 +38,7 @@ Under the 30 kN uniformly distributed load (NOT including weight), each of the f
 <img src="{{ '/assets/images/free-body-diagram-1.png' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
 <img src="{{ '/assets/images/truss-calculations-1.png' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
 <img src="{{ '/assets/images/member-forces.png' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
+<img src="{{ '/assets/images/material.png' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
 
 
 
