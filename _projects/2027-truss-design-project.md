@@ -42,5 +42,7 @@ Under the 30 kN uniformly distributed load (NOT including weight), each of the f
 <img src="{{ '/assets/images/2.png' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
 <img src="{{ '/assets/images/3.png' | relative_url }}" alt="Waddell A Truss Design" style="width: 100%; height: auto;">
 
+**Member forces and Factor of Safety**  
+**Combined gravity load:** Two side trusses, five floor beams and the timber deck weigh 23.194 kN total. Adding 30 KN of live load gives 53.194 or 13.299 kN per bearing. 
 
 
